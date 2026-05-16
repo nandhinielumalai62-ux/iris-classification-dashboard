@@ -47,7 +47,7 @@ def load_and_train(dataset_path):
     results = train_and_evaluate(processed_df)
     return raw_df, results
 
-data_path = "dataset/iris.csv"
+data_path = "dataset/Iris.csv"
 
 if os.path.exists(data_path):
     with st.spinner("Initializing AI Engine and processing dataset..."):
