@@ -1,0 +1,47 @@
+/* assets/styles.css */
+[data-testid="stAppViewContainer"] {
+    background-color: #120A1E; /* Deep Purple Dark Theme */
+    color: #FFFFFF;
+}
+
+.stMetric {
+    background-color: #1F1533;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    border: 1px solid #3B2A5E;
+}
+
+/* Prediction Result Card */
+.result-card {
+    background: linear-gradient(135deg, #4A00E0 0%, #8E2DE2 100%);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.result-card h2 {
+    margin: 0;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.result-card p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    background-color: #0E071A;
+    border-right: 1px solid #23163A;
+}
